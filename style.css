@@ -1,0 +1,120 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #f4f4f4, #eaeaea);
+}
+
+/* NAV */
+nav {
+  background: #222;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+nav a { color: white; text-decoration: none; }
+
+/* PAGE */
+.page { animation: pageFade 0.8s ease-in; }
+@keyframes pageFade {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* CENTRAGE SECTIONS */
+section {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* BUTTON */
+.btn, button {
+  background: #007BFF;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* ACCUEIL */
+.profile-img {
+  width: 150px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+/* ABOUT */
+.about-container {
+  display: flex;
+  align-items: center;        /* centre verticalement */
+  justify-content: center;
+  gap: 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* On fixe une largeur maximale pour l'image */
+.about-photo img {
+  width: 100%;
+  max-width: 400px;           /* limite la largeur de l'image */
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Le texte occupe le reste de l'espace */
+.about-text {
+  flex: 1;                     /* occupe tout l'espace restant */
+  text-align: left;
+}
+
+/* PROJECTS */
+.projects-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.project {
+  background: white;
+  width: 300px;
+  padding: 15px;
+  border-radius: 8px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.project:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+.project img { width: 100%; border-radius: 5px; }
+
+/* FORM */
+form {
+  max-width: 500px;
+  margin: auto;
+}
+form input, textarea {
+  width: 100%;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  padding: 8px;
+}
+
+/* SCROLL ANIMATION */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 0.8s;
+}
+.reveal.active { opacity: 1; transform: translateY(0); }
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .about-container { flex-direction: column; }
+}

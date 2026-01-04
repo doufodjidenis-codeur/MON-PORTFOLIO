@@ -1,140 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="Assets/portfolio.css">
+  <meta charset="UTF-8">
+  <title>Accueil</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="header">
-        
-            <h1>DOUFODJI Denis</h1>
-            <div class="left_part_header">
-                <nav class="header_nav">
-                    <ul>
-                        <li><a href="#Acceuil"> Acceuil</a></li>
-                        <li><a href="#A_propos"> A propos</a></li>
-                        <li><a href="#Compétences">Compétences</a></li>
-                        <li><a href="#Projets">Projets</a></li>
-                        <li><a href="#Contacts">Contacts</a></li>
-                    </ul>
-                </nav>
-                <button class="download_button">Télécharger le CV</button>
-            </div>
-        
-    </header>
-    <!-- section acceuil -->
-    <section id="Acceuil">
-        <div class="acceuil_content">
-            <div class="welcome">
-                <h2>Bienvenue sur mon Portfolio.</h2>
-                <p>Je suis DOUFODJI Denis, développeur web et mobile.</p>
-                <button class="mon_CV">Mon CV</button>
-                <button class="a_propos_button"><a href="#A_propos">A propos</a></button>
-            </div>
-            <div class="ma_photo">
-                <img src="Assets/MYphoto.png" alt="ma photo">
-            </div>
-        </div>    
-    </section>
 
-    <!-- section a propos -->
-    <section id="A_propos">
-        <div class="a_propos_content">
-            <h3>A propos de moi</h3>
-            <p>Je suis en formation web et mobile. Je suis passionné par le monde numerique </p>
-        </div>
-        <div class="statistiques">
-            <div class="projets_realises">
-                <h3>5+</h3>
-                <p>projets realisés</p>
-            </div>
-            <div class="experiences">
-                <h3>1 mois</h3>
-                <p>d'expériences</p>
-            </div>   
-        </div>
-    </section>
+<nav>
+  <a href="index.html">Accueil</a>
+  <a href="about.html">À propos</a>
+  <a href="skills.html">Compétences</a>
+  <a href="projects.html">Projets</a>
+  <a href="contact.html">Contact</a>
+</nav>
 
-    <!-- section competences -->
-    <section id="Compétences">
-        <h3>Compétences</h3>
-        <p>J'ai actuellement un niveau debutant en HTML, CSS, JavaScript. Je suis toutefois en formation Web et mobile.</p>
-        <div class="competences_list">
-            <div>developpement web</div>
-            <div>developpement mobile</div>
-        </div>
-    </section>
+<div class="page">
+  <section class="fade-in">
+    <img src="images/profile_picture.jpeg" alt="Photo du propriétaire" class="profile-img">
+    <h1>Bienvenue sur mon portfolio</h1>
+    <p>Étudiant en développement web</p>
+    <a href="cv.pdf" download class="btn">📄 Télécharger mon CV</a>
+  </section>
+</div>
 
-    <!-- section projets -->
-    <section id="Projets">
-        <div class="projets_text">
-            <h3>Projets</h3>
-            <p>voici quelques de mes projets</p>
-        </div>
-        <div class="works">
-                <figure>
-                    <a href="https://github.com/SAEI-CUBE-DCLIC-SEPTEMBRE-2025/projet-dclic-oif-cubetogo-nov-2025-lome-denis.doufodji.carte-mentale" target="_blank">
-                        <img src="Assets/image_carte_mentale.png" alt="image de la carte mentale">
-                    </a>                    
-                    <figcaption>
-                        <h6>Carte mentale</h6>
-                        <p>design Web</p>
-                    </figcaption>
-                </figure>
-                <figure>
-                    <a href="https://github.com/SAEI-CUBE-DCLIC-SEPTEMBRE-2025/projet-dclic-oif-cubetogo-nov-2025-lome-denis.doufodji.introduction-html" target="_blank">
-                        <img src="Assets/logohtml.png" alt="projet html">
-                    </a>                    
-                    <figcaption>
-                        <h6>projet sur le html</h6>
-                        <p>design Web</p>
-                    </figcaption>
-                </figure>
-                <figure>
-                    <a href="https://github.com/SAEI-CUBE-DCLIC-SEPTEMBRE-2025/projet-dclic-oif-cubetogo-nov-2025-lome-doufodji.denis.intro-css" target="_blank">
-                        <img src="Assets/logoCSS.png" alt="projet css">
-                    </a>
-                    <figcaption>
-                        <h6>projet sur le css</h6>
-                        <p>design Web</p>
-                    </figcaption>
-                </figure>
-                <figure>
-                    <a href="https://github.com/SAEI-CUBE-DCLIC-SEPTEMBRE-2025/projet-dclic-oif-cubetogo-nov-2025-lome-doufodji.denis.intro-javascript" target="_blank">
-                        <img src="Assets/logoJS.png" alt="projet javascript">
-                    </a>
-                    <figcaption>
-                        <h6>projet sur le javscript</h6>
-                        <p>design Web</p>
-                    </figcaption>
-                </figure>
-        </div>
-    </section>
-
-    <!-- section contacts -->
-    <section id="Contacts">
-         <div class="ecrit-nous">
-                <div class="avant_icones">
-                    <h3>Contacts</h3>
-                    <p>tu as des idées de projets ou tu veux juste discuter ? contacte moi.</p>
-                </div>                    
-                <div class="icones">
-                    <p><img src="Assets/téléphone.png" alt="téléphone"> 91716993</p>
-                    <p><img src="Assets/email.png" alt="email"> doufodjidenis@gmail.com</p>
-                    <p><img src="Assets/localisation.png" alt="localisation"> Lome,Togo</p>
-                </div>
-            </div>
-            <div class="send_message">
-                <form action="" method="post">
-                    <input type="text" id="name" name="name" placeholder="votre nom">
-                    <input type="email" id="email" name="email" placeholder="email">
-                    <input type="number" id="number" name="phone_number" placeholder="numéro de telephone">
-                    <textarea name="message" id="message" placeholder="mettez votre message"></textarea>
-                    <button type="submit" class="submit_button">Envoyer</button>
-                </form>
-            </div> 
-    </section>
+<script src="script.js"></script>
 </body>
 </html>
